@@ -54,9 +54,10 @@ A frontend practice project focused on recreating a website layout and improving
 
 ## Leadership & Activities
 
-- **Joint General Secretary**, Sports Club — 2024–2025
+- **Vice President**, Sports Club — 2026–2027
+-  **Joint General Secretary**, Sports Club — 2025–2026
 - **HR**, Cultural Club — 2024–2025
-- **Secretary (ICT)**, Sports Club — 2023–2024
+- **Secretary HR (ICT)**, Sports Club — 2024–2025
 - **Executive Member**, Programming Club — 2023–2024
 
 *Rangpur Engineering College (affiliated with the University of Rajshahi).*
